@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building this Website | SANGO NCUNGU Blaise Joy</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="week01-git.html">Git and GitHub</a>
+    <a href="week01-editor.html">Code editor</a>
+    <a href="week02-website.html">Building this website</a>
+    <a href="../public-speaking.html">Public speaking</a>
+  </nav>
+
+  <h1>Building this Website</h1>
+
+  <h2>Assignment Requirements</h2>
+  <p>
+    The assignment required me to build a personal portfolio website with six
+    pages and one menu that links them all, then publish it with GitHub Pages.
+    All images must be resized to under 300 kB.
+  </p>
+
+  <h2>Why I Chose Hand-Written HTML and CSS</h2>
+  <p>
+    I chose hand-written HTML and CSS because it needs no extra software, I
+    already studied web design in my course, and it helps me understand exactly
+    how a web page is built.
+  </p>
+
+  <h2>How the Site Is Organised</h2>
+  <pre><code>Sango03-jjn.github.io/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── style.css
+├── assignments/
+│   ├── week01-git.html
+│   ├── week01-editor.html
+│   └── week02-website.html
+└── images/
+    ├── assignments/
+    └── public-speaking/</code></pre>
+  <p>
+    Every page uses the same <code>style.css</code> file and the same menu at
+    the top. File names are lowercase with hyphens and no spaces.
+  </p>
+
+  <h2>What I Did</h2>
+  <ol>
+    <li>
+      I created the folders and empty files from Git Bash:
+      <pre><code>mkdir -p assignments images/assignments images/public-speaking
+touch index.html about.html public-speaking.html style.css
+touch assignments/week01-git.html assignments/week01-editor.html assignments/week02-website.html</code></pre>
+    </li>
+    <li>
+      I wrote <code>style.css</code> first, so every page shares the same
+      fonts, colours and menu style.
+    </li>
+    <li>
+      I wrote the first page, <code>index.html</code>. It starts with
+      <code>&lt;!DOCTYPE html&gt;</code> and a <code>&lt;head&gt;</code> that
+      links to <code>style.css</code>. The <code>&lt;body&gt;</code> holds the
+      menu in a <code>&lt;nav&gt;</code> element, my name as the main heading,
+      my photo, a short paragraph about me and a list of links to every page.
+    </li>
+    <li>
+      I copied the same menu into every other page. In the pages inside the
+      <code>assignments</code> folder, the links start with
+      <code>../</code> so they go back up one folder.
+    </li>
+    <li>
+      I previewed every page with Live Server while I wrote.
+    </li>
+    <li>
+      I resized each photo to under 300 kB before adding it to the
+      <code>images</code> folder.
+    </li>
+    <li>
+      I saved my work to GitHub:
+      <pre><code>git add .
+git commit -m "Add all website pages"
+git push</code></pre>
+    </li>
+    <li>
+      I published the site with GitHub Pages: in my repository I opened
+      Settings, then Pages. Under Build and deployment I set the source to
+      Deploy from a branch, selected <code>main</code> and <code>/ (root)</code>,
+      and clicked Save.
+      <figure>
+        <img src="../images/assignments/github-pages-settings.png"
+             alt="GitHub Pages settings showing the main branch and root folder selected">
+        <figcaption>GitHub Pages settings.</figcaption>
+      </figure>
+    </li>
+    <li>
+      After about a minute, my site was live at
+      <a href="https://sango03-jjn.github.io">https://sango03-jjn.github.io</a>.
+      <figure>
+        <img src="../images/assignments/live-site.png"
+             alt="My portfolio home page open at sango03-jjn.github.io in a browser">
+        <figcaption>My site live on the internet.</figcaption>
+      </figure>
+    </li>
+  </ol>
+
+  <h2>Problems Encountered and How I Solved Them</h2>
+  <p>[Write any problem you met while building or publishing the site and how you fixed it.]</p>
+
+  <h2>Group Review Feedback</h2>
+  <p>
+    [After your teammates review your site, write one short paragraph: the
+    feedback you received and what you changed.]
+  </p>
+
+  <h2>What I Would Improve Next</h2>
+  <ul>
+    <li>Add my own photo and more detail about my interests.</li>
+    <li>Make the menu work better on small phone screens.</li>
+    <li>Add more screenshots to every page.</li>
+  </ul>
+
+  <h2>What I Learned</h2>
+  <p>
+    [Write two or three sentences in your own words about building and
+    publishing a website.]
+  </p>
+
+  <h2>Files and References</h2>
+  <ul>
+    <li><a href="https://docs.github.com/pages">GitHub Pages documentation</a></li>
+    <li><a href="https://developer.mozilla.org/en-US/docs/Learn/HTML">MDN Web Docs: Learn HTML</a></li>
+    <li>Guidance and assistance from the Claude AI assistant.</li>
+  </ul>
+
+  <footer>
+    <p>&copy; 2026 SANGO NCUNGU Blaise Joy</p>
+  </footer>
+</body>
+</html>
